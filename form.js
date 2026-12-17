@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const data = {
       name: d.get('name'), company: d.get('company'), phone: d.get('phone'),
       email: d.get('email'), city: d.get('city'), notes: d.get('notes'),
-      interests: d.getAll('interests'), page: location.pathname,
+      missedPerWeek: d.get('missed'), page: location.pathname,
       submittedAt: new Date().toISOString()
     };
     try {
