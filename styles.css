@@ -141,3 +141,16 @@ footer a{color:var(--light)}
   .phone-wrap{padding:14px;width:100%}
   .phone{width:100%}
 }
+
+/* Dark accents */
+.dark{background:var(--night);color:var(--light);background-image:radial-gradient(700px 380px at 85% 50%,rgba(242,107,29,.13),transparent 65%)}
+.dark .eyebrow{color:var(--orange)}
+.dark .big{color:var(--light-m)}
+.stat-card.dark-card{background:var(--night);border-color:var(--night);box-shadow:0 18px 40px rgba(23,25,28,.22)}
+.dark-card .stat-line{color:var(--light)}
+.dark-card .note{color:var(--light-m)}
+.mini-thread{display:flex;flex-direction:column;gap:10px;max-width:380px;justify-self:end;width:100%}
+.mini-thread .msg{font-size:.95rem}
+.mini-thread .msg.out{background:#2a2e33;color:var(--light)}
+.mini-thread .booked{background:rgba(26,127,55,.18);color:#6fd58c}
+@media(max-width:900px){.mini-thread{justify-self:start}}
