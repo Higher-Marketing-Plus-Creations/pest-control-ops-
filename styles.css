@@ -154,3 +154,19 @@ footer a{color:var(--light)}
 .mini-thread .msg.out{background:#2a2e33;color:var(--light)}
 .mini-thread .booked{background:rgba(26,127,55,.18);color:#6fd58c}
 @media(max-width:900px){.mini-thread{justify-self:start}}
+
+/* Contact card + footer + legal pages */
+.contact-card h3{font-size:1.35rem;margin-bottom:6px}
+.contact-card .btn{width:100%}
+.contact-lines{margin-top:24px;border-top:1px solid var(--line);padding-top:18px;display:grid;gap:10px;font-size:.95rem;color:var(--ink2)}
+.contact-lines span{display:inline-block;width:64px;font-weight:700;color:var(--ink);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;line-height:1.7}
+.foot b{color:var(--light)}
+.foot-links{text-align:right}
+@media(max-width:700px){.foot-links{text-align:left}}
+.legal-top{background:var(--night);padding:22px 0}
+.legal{max-width:780px;padding:64px 28px 90px;margin:0 auto}
+.legal h1{font-size:2.4rem;margin:0 0 6px}
+.legal h2{font-size:1.25rem;margin:34px 0 8px}
+.legal p,.legal li{color:var(--ink2)}
+.legal .updated{color:var(--muted);font-size:.9rem;margin-bottom:28px}
